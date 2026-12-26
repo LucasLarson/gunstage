@@ -14,6 +14,7 @@
 
 **Merged pull requests:**
 
+- chore\(deps\): bump actions/checkout from v6 to v7 [\#159](https://github.com/LucasLarson/gunstage/pull/159) ([dependabot[bot]](https://github.com/apps/dependabot))
 - chore\(deps\): bump ad-m/github-push-action from v1.1.0 to v1.3.0 [\#158](https://github.com/LucasLarson/gunstage/pull/158) ([renovate[bot]](https://github.com/apps/renovate))
 - chore\(deps\): bump ruby from 4.0.2 to 4.0.5 [\#157](https://github.com/LucasLarson/gunstage/pull/157) ([renovate[bot]](https://github.com/apps/renovate))
 - chore\(deps\): bump ad-m/github-push-action from v1.0.0 to v1.1.0 [\#156](https://github.com/LucasLarson/gunstage/pull/156) ([renovate[bot]](https://github.com/apps/renovate))
@@ -62,7 +63,7 @@
 
 ## [v1.9.1](https://github.com/LucasLarson/gunstage/tree/v1.9.1) (2022-10-30)
 
-[Full Changelog](https://github.com/LucasLarson/gunstage/compare/v1.9.0...v1.9.1)
+[Full Changelog](https://github.com/LucasLarson/gunstage/compare/v1.8.2...v1.9.1)
 
 **Implemented enhancements:**
 
@@ -101,7 +102,7 @@
 
 ## [v1.8.1](https://github.com/LucasLarson/gunstage/tree/v1.8.1) (2022-05-25)
 
-[Full Changelog](https://github.com/LucasLarson/gunstage/compare/v1.8.0...v1.8.1)
+[Full Changelog](https://github.com/LucasLarson/gunstage/compare/v1.7.1...v1.8.1)
 
 ## [v1.8.0](https://github.com/LucasLarson/gunstage/tree/v1.8.0) (2022-05-25)
 
