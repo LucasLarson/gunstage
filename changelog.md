@@ -14,6 +14,7 @@
 
 **Merged pull requests:**
 
+- chore\(deps\): bump super-linter from v8 to v9 [\#162](https://github.com/LucasLarson/gunstage/pull/162) ([renovate[bot]](https://github.com/apps/renovate))
 - chore\(deps\): bump ruby from v4.0.5 to v4.1.0 [\#161](https://github.com/LucasLarson/gunstage/pull/161) ([renovate[bot]](https://github.com/apps/renovate))
 - chore\(deps\): bump actions/checkout from v6 to v7 [\#159](https://github.com/LucasLarson/gunstage/pull/159) ([dependabot[bot]](https://github.com/apps/dependabot))
 - chore\(deps\): bump ad-m/github-push-action from v1.1.0 to v1.3.0 [\#158](https://github.com/LucasLarson/gunstage/pull/158) ([renovate[bot]](https://github.com/apps/renovate))
